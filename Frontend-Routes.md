@@ -8,4 +8,4 @@ Post
 `/post/:id`
 
 Create Post
-'/createpost'
+`/createpost`
