@@ -25,5 +25,5 @@
 
 # Comments
    * `POST /api/post/:id/comments`
-   * `PUT /api/post/:id/comments/:id`
+   * `PUT /api/post/comments/:id`
    * `DELETE /api/post/:id/comments/:id`
