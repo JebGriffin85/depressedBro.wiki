@@ -7,3 +7,5 @@ User Profile
 Post
 `/post/:id`
 
+Create Post
+'/createpost'
