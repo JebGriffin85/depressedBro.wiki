@@ -12,9 +12,6 @@
 `POST /api/users/signup`
    * used to sign up a new user
 
-# show user
-`GET /api/users/`
-   * used to show if a user is logged in or not. 
 
 # Posts
    * `GET /api/post`
