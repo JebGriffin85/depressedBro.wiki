@@ -1,16 +1,4 @@
 
-# Login 
-`POST  /api/users/login`
-   * used to login the user
-
-# Logout
-`DELETE /api/users/logout`
-   * used to logout the user
-
-
-# Signup
-`POST /api/users/signup`
-   * used to sign up a new user
 
 
 # Posts
